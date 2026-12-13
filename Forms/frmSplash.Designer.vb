@@ -111,7 +111,7 @@ Namespace Forms
             Me.pnlCard.Location = New System.Drawing.Point(60, 226)
             Me.pnlCard.Name = "pnlCard"
             Me.pnlCard.Padding = New System.Windows.Forms.Padding(20)
-            Me.pnlCard.Size = New System.Drawing.Size(640, 115)
+            Me.pnlCard.Size = New System.Drawing.Size(640, 152)
             Me.pnlCard.TabIndex = 5
             '
             'btnExit
@@ -120,7 +120,7 @@ Namespace Forms
             Me.btnExit.CustomTextColor = System.Drawing.Color.FromArgb(CType(CType(203, Byte), Integer), CType(CType(213, Byte), Integer), CType(CType(225, Byte), Integer))
             Me.btnExit.Font = New System.Drawing.Font("Segoe UI Semibold", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point)
             Me.btnExit.HoverColor = System.Drawing.Color.FromArgb(CType(CType(50, Byte), Integer), CType(CType(239, Byte), Integer), CType(CType(68, Byte), Integer), CType(CType(68, Byte), Integer))
-            Me.btnExit.Location = New System.Drawing.Point(325, 62)
+            Me.btnExit.Location = New System.Drawing.Point(325, 104)
             Me.btnExit.Name = "btnExit"
             Me.btnExit.PrimaryColor = System.Drawing.Color.FromArgb(CType(CType(35, Byte), Integer), CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer), CType(CType(255, Byte), Integer))
             Me.btnExit.Size = New System.Drawing.Size(100, 32)
@@ -134,7 +134,7 @@ Namespace Forms
             Me.btnRetry.CustomTextColor = System.Drawing.Color.FromArgb(CType(CType(7, Byte), Integer), CType(CType(10, Byte), Integer), CType(CType(14, Byte), Integer))
             Me.btnRetry.Font = New System.Drawing.Font("Segoe UI Semibold", 9.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point)
             Me.btnRetry.HoverColor = System.Drawing.Color.FromArgb(CType(CType(245, Byte), Integer), CType(CType(158, Byte), Integer), CType(CType(11, Byte), Integer))
-            Me.btnRetry.Location = New System.Drawing.Point(215, 62)
+            Me.btnRetry.Location = New System.Drawing.Point(215, 104)
             Me.btnRetry.Name = "btnRetry"
             Me.btnRetry.PrimaryColor = System.Drawing.Color.FromArgb(CType(CType(16, Byte), Integer), CType(CType(185, Byte), Integer), CType(CType(129, Byte), Integer))
             Me.btnRetry.Size = New System.Drawing.Size(100, 32)
@@ -147,9 +147,10 @@ Namespace Forms
             Me.lblStatusTicker.BackColor = System.Drawing.Color.Transparent
             Me.lblStatusTicker.Font = New System.Drawing.Font("Segoe UI Semibold", 9.5!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point)
             Me.lblStatusTicker.ForeColor = System.Drawing.Color.FromArgb(CType(CType(56, Byte), Integer), CType(CType(189, Byte), Integer), CType(CType(248, Byte), Integer))
-            Me.lblStatusTicker.Location = New System.Drawing.Point(24, 66)
+            Me.lblStatusTicker.Location = New System.Drawing.Point(24, 64)
             Me.lblStatusTicker.Name = "lblStatusTicker"
-            Me.lblStatusTicker.Size = New System.Drawing.Size(592, 24)
+            Me.lblStatusTicker.Size = New System.Drawing.Size(592, 32)
+            Me.lblStatusTicker.AutoEllipsis = True
             Me.lblStatusTicker.TabIndex = 3
             Me.lblStatusTicker.Text = "Starting workspace..."
             '
@@ -190,7 +191,7 @@ Namespace Forms
             Me.lblFooter.BackColor = System.Drawing.Color.Transparent
             Me.lblFooter.Font = New System.Drawing.Font("Segoe UI", 8.5!, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point)
             Me.lblFooter.ForeColor = System.Drawing.Color.FromArgb(CType(CType(100, Byte), Integer), CType(CType(116, Byte), Integer), CType(CType(139, Byte), Integer))
-            Me.lblFooter.Location = New System.Drawing.Point(40, 364)
+            Me.lblFooter.Location = New System.Drawing.Point(40, 398)
             Me.lblFooter.Name = "lblFooter"
             Me.lblFooter.Size = New System.Drawing.Size(680, 20)
             Me.lblFooter.TabIndex = 6
@@ -206,7 +207,7 @@ Namespace Forms
             Me.AutoScaleDimensions = New System.Drawing.SizeF(7.0!, 15.0!)
             Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
             Me.BackColor = System.Drawing.Color.FromArgb(CType(CType(7, Byte), Integer), CType(CType(10, Byte), Integer), CType(CType(14, Byte), Integer))
-            Me.ClientSize = New System.Drawing.Size(760, 410)
+            Me.ClientSize = New System.Drawing.Size(760, 440)
             Me.Controls.Add(Me.lblFooter)
             Me.Controls.Add(Me.pnlCard)
             Me.Controls.Add(Me.lblDirectorate)

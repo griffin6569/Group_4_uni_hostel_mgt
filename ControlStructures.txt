@@ -22,3 +22,6 @@ Database and UI code uses Using for connections, commands, readers, and drawing 
 
 AndAlso
 DbConfig.vb uses AndAlso when checking whether a port should be added to the server name.
+
+While
+frmSplash.vb uses a While loop to wait until the smooth progress bar animation reaches 100% before opening the portal chooser.

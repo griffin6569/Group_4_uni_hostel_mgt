@@ -243,6 +243,7 @@ Namespace Forms
         End Sub
 
         Private Sub HandleInitializationFailure(title As String, errorMessage As String)
+            _isInitializing = False
             _initError = True
             lblStatusTicker.ForeColor = ThemeManager.Coral
             lblStatusTicker.Text = $"Connection Notice: {errorMessage}"
