@@ -23,3 +23,8 @@ AllocationRepository.vb
 semStatus - the semester status checked before making an allocation.
 studAllocCount - the number of active allocations already held by a student.
 currentRate - the bed rate copied into the new allocation's semester fee.
+
+Splash screen - Forms\frmSplash.vb
+_currentProgress and _targetProgress (Single) - track the animated and target loading percentages on the splash screen.
+_isInitializing (Boolean) - prevents duplicate startup runs and resets on failure so the Retry button works.
+_initError (Boolean) - switches the progress bar fill to red when database initialization fails.
