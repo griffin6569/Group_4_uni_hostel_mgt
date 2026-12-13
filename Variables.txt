@@ -1,0 +1,25 @@
+VARIABLES USED IN THE HOSTEL MANAGEMENT SYSTEM
+
+Bed model - Models\Bed.vb
+BedId (Integer) - identifies a bed record.
+SemesterRate (Decimal) - stores the bed's current semester price.
+Status (String) - records whether the bed is AVAILABLE, OCCUPIED, or in another state.
+
+Student model - Models\Student.vb
+RegistrationNumber (String) - the student's university registration number.
+StudentStatus (String) - records whether the student is ACTIVE, SUSPENDED, GRADUATED, or DEFERRED.
+
+Allocation model - Models\BedAllocation.vb
+CheckInDate (DateTime?) - the student's check-in date; it can be empty.
+SemesterFee (Decimal) - the fee saved for the allocation.
+BalanceOwed (Decimal) - the remaining amount due.
+
+DashboardRepository.vb
+stats (DashboardStatistics) - holds the figures prepared for the dashboard.
+currentSemester (Semester) - the semester used for the dashboard figures.
+dtBeds and dtFin (DataTable) - hold the bed and finance query results.
+
+AllocationRepository.vb
+semStatus - the semester status checked before making an allocation.
+studAllocCount - the number of active allocations already held by a student.
+currentRate - the bed rate copied into the new allocation's semester fee.

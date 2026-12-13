@@ -1,0 +1,24 @@
+CONTROL STRUCTURES USED IN THE HOSTEL MANAGEMENT SYSTEM
+
+If / Else
+DashboardRepository.vb checks whether a semester ID was supplied. It loads that semester or uses the current one.
+AllocationRepository.vb checks the semester, student allocation count, and bed status before creating an allocation.
+
+Select Case
+Program.vb uses Select Case to handle command-line options.
+GlassStatusChip.vb uses it to set the colour for a status.
+
+For Each
+Repositories use For Each to read query rows and build lists of model objects.
+
+Try / Catch
+AllocationRepository.vb catches allocation errors and rolls back the transaction.
+
+Finally
+DatabaseConnection.vb uses Finally for connection cleanup.
+
+Using
+Database and UI code uses Using for connections, commands, readers, and drawing resources so they are disposed when finished.
+
+AndAlso
+DbConfig.vb uses AndAlso when checking whether a port should be added to the server name.
